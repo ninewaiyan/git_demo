@@ -1,0 +1,1 @@
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIQPGefgx2LmjTauqkGtiERRKSYpIZ1/0OdNU9oxZfIm ubuntu@ubuntu-VirtualBox
